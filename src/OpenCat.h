@@ -77,7 +77,7 @@
 #define BOARD "B"
 #endif
 
-#define DATE "261123"  // YYMMDD
+#define DATE "261206"  // YYMMDD
 String SoftwareVersion = "";
 String uniqueName = "";
 
